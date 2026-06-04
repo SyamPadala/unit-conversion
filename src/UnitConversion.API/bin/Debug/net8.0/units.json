@@ -1,0 +1,21 @@
+{
+  "Units": [
+    { "Name": "meter",       "Category": "Length",      "Factor": 1.0,           "Offset": 0 },
+    { "Name": "kilometer",   "Category": "Length",      "Factor": 1000.0,        "Offset": 0 },
+    { "Name": "centimeter",  "Category": "Length",      "Factor": 0.01,          "Offset": 0 },
+    { "Name": "millimeter",  "Category": "Length",      "Factor": 0.001,         "Offset": 0 },
+    { "Name": "mile",        "Category": "Length",      "Factor": 1609.344,      "Offset": 0 },
+    { "Name": "yard",        "Category": "Length",      "Factor": 0.9144,        "Offset": 0 },
+    { "Name": "foot",        "Category": "Length",      "Factor": 0.3048,        "Offset": 0 },
+    { "Name": "inch",        "Category": "Length",      "Factor": 0.0254,        "Offset": 0 },
+    { "Name": "kelvin",      "Category": "Temperature", "Factor": 1.0,           "Offset": 0 },
+    { "Name": "celsius",     "Category": "Temperature", "Factor": 1.0,           "Offset": 273.15 },
+    { "Name": "fahrenheit",  "Category": "Temperature", "Factor": 0.5555555556,  "Offset": 255.3722222222 },
+    { "Name": "kilogram",    "Category": "Weight",      "Factor": 1.0,           "Offset": 0 },
+    { "Name": "gram",        "Category": "Weight",      "Factor": 0.001,         "Offset": 0 },
+    { "Name": "milligram",   "Category": "Weight",      "Factor": 0.000001,      "Offset": 0 },
+    { "Name": "tonne",       "Category": "Weight",      "Factor": 1000.0,        "Offset": 0 },
+    { "Name": "pound",       "Category": "Weight",      "Factor": 0.45359237,    "Offset": 0 },
+    { "Name": "ounce",       "Category": "Weight",      "Factor": 0.0283495231,  "Offset": 0 }
+  ]
+}

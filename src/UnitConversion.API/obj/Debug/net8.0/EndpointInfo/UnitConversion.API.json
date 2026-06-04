@@ -1,0 +1,152 @@
+{
+  "openapi": "3.0.1",
+  "info": {
+    "title": "Unit Conversion API",
+    "description": "A RESTful API for converting numerical values between units of measurement.",
+    "version": "v1"
+  },
+  "paths": {
+    "/api/Conversion/convert": {
+      "post": {
+        "tags": [
+          "Conversion"
+        ],
+        "summary": "Converts a numerical value from one unit to another.",
+        "requestBody": {
+          "description": "The conversion request containing the value, source unit, and target unit.",
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ConversionRequest"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ConversionRequest"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/ConversionRequest"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ConversionResponse"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Bad Request",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "ConversionRequest": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "number",
+            "format": "double"
+          },
+          "fromUnit": {
+            "enum": [
+              "meter",
+              "kilometer",
+              "centimeter",
+              "millimeter",
+              "mile",
+              "yard",
+              "foot",
+              "inch",
+              "celsius",
+              "fahrenheit",
+              "kelvin",
+              "kilogram",
+              "gram",
+              "milligram",
+              "tonne",
+              "pound",
+              "ounce"
+            ],
+            "type": "string",
+            "nullable": true
+          },
+          "toUnit": {
+            "enum": [
+              "meter",
+              "kilometer",
+              "centimeter",
+              "millimeter",
+              "mile",
+              "yard",
+              "foot",
+              "inch",
+              "celsius",
+              "fahrenheit",
+              "kelvin",
+              "kilogram",
+              "gram",
+              "milligram",
+              "tonne",
+              "pound",
+              "ounce"
+            ],
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "ConversionResponse": {
+        "type": "object",
+        "properties": {
+          "inputValue": {
+            "type": "number",
+            "format": "double"
+          },
+          "fromUnit": {
+            "type": "string",
+            "nullable": true
+          },
+          "toUnit": {
+            "type": "string",
+            "nullable": true
+          },
+          "result": {
+            "type": "number",
+            "format": "double"
+          }
+        },
+        "additionalProperties": false
+      },
+      "ErrorResponse": {
+        "type": "object",
+        "properties": {
+          "error": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  }
+}

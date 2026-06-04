@@ -1,0 +1,33 @@
+[
+  {
+    "ContainingType": "UnitConversion.API.Controllers.ConversionController",
+    "Method": "Convert",
+    "RelativePath": "api/Conversion/convert",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "UnitConversion.API.Models.ConversionRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "UnitConversion.API.Models.ConversionResponse",
+        "MediaTypes": [
+          "application/json"
+        ],
+        "StatusCode": 200
+      },
+      {
+        "Type": "UnitConversion.API.Models.ErrorResponse",
+        "MediaTypes": [
+          "application/json"
+        ],
+        "StatusCode": 400
+      }
+    ]
+  }
+]

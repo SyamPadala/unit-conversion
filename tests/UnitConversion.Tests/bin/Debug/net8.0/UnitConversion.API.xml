@@ -1,0 +1,15 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>UnitConversion.API</name>
+    </assembly>
+    <members>
+        <member name="M:UnitConversion.API.Controllers.ConversionController.Convert(UnitConversion.API.Models.ConversionRequest)">
+            <summary>
+            Converts a numerical value from one unit to another.
+            </summary>
+            <param name="request">The conversion request containing the value, source unit, and target unit.</param>
+            <returns>The converted value with input and output unit details.</returns>
+        </member>
+    </members>
+</doc>
